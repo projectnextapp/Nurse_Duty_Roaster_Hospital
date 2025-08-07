@@ -22,7 +22,7 @@
 export const initialNurses = [
   { 
     id: 1, 
-    name: 'Sarah Johnson', 
+    name: 'ZIta Oluchi', 
     qualification: 'RN', 
     experience: 'Senior', 
     department: 'ICU', 
@@ -37,7 +37,7 @@ export const initialNurses = [
   },
   { 
     id: 2, 
-    name: 'Michael Chen', 
+    name: 'Anowa Blessing', 
     qualification: 'MW', 
     experience: 'Junior', 
     department: 'Maternity', 
@@ -51,7 +51,7 @@ export const initialNurses = [
   },
   { 
     id: 3, 
-    name: 'Emma Davis', 
+    name: 'Nwaehie Adaezie', 
     qualification: 'RN-MW', 
     experience: 'Senior', 
     department: 'Emergency', 
@@ -65,7 +65,7 @@ export const initialNurses = [
   },
   { 
     id: 4, 
-    name: 'James Wilson', 
+    name: 'Emeka Ndionyenma', 
     qualification: 'RN', 
     experience: 'Mid-level', 
     department: 'Surgery', 
@@ -79,7 +79,7 @@ export const initialNurses = [
   },
   { 
     id: 5, 
-    name: 'Lisa Brown', 
+    name: 'Rebecca Micheal', 
     qualification: 'MW', 
     experience: 'Senior', 
     department: 'Maternity', 
@@ -93,7 +93,7 @@ export const initialNurses = [
   },
   { 
     id: 6, 
-    name: 'David Miller', 
+    name: 'Cynthia Demian', 
     qualification: 'RN', 
     experience: 'Junior', 
     department: 'ICU', 
@@ -107,7 +107,7 @@ export const initialNurses = [
   },
   { 
     id: 7, 
-    name: 'Anna Taylor', 
+    name: 'Agatha Uche', 
     qualification: 'RN-MW', 
     experience: 'Mid-level', 
     department: 'Emergency', 
@@ -121,7 +121,7 @@ export const initialNurses = [
   },
   { 
     id: 8, 
-    name: 'Robert Garcia', 
+    name: 'Tochi Okeke', 
     qualification: 'RN', 
     experience: 'Senior', 
     department: 'Surgery', 
@@ -135,7 +135,7 @@ export const initialNurses = [
   },
   { 
     id: 9, 
-    name: 'Jennifer Lopez', 
+    name: 'Ada Okoro', 
     qualification: 'MW', 
     experience: 'Mid-level', 
     department: 'Maternity', 
@@ -149,7 +149,7 @@ export const initialNurses = [
   },
   { 
     id: 10, 
-    name: 'Kevin Wang', 
+    name: 'Kevin Nwangele', 
     qualification: 'RN', 
     experience: 'Junior', 
     department: 'ICU', 
@@ -163,7 +163,7 @@ export const initialNurses = [
   },
   { 
     id: 11, 
-    name: 'Maria Rodriguez', 
+    name: 'Nnamdi Herbert', 
     qualification: 'RN-MW', 
     experience: 'Senior', 
     department: 'Emergency', 
@@ -177,7 +177,7 @@ export const initialNurses = [
   },
   { 
     id: 12, 
-    name: 'Thomas Anderson', 
+    name: 'Sportless Ifesinachi', 
     qualification: 'RN', 
     experience: 'Mid-level', 
     department: 'Surgery', 
@@ -191,7 +191,7 @@ export const initialNurses = [
   },
   { 
     id: 13, 
-    name: 'Amanda White', 
+    name: 'Ogechukwu Favor', 
     qualification: 'MW', 
     experience: 'Senior', 
     department: 'Maternity', 
@@ -205,7 +205,7 @@ export const initialNurses = [
   },
   { 
     id: 14, 
-    name: 'Christopher Lee', 
+    name: 'Sabina Elewechi', 
     qualification: 'RN', 
     experience: 'Junior', 
     department: 'ICU', 
@@ -219,7 +219,7 @@ export const initialNurses = [
   },
   { 
     id: 15, 
-    name: 'Rachel Green', 
+    name: 'Lilian Navy', 
     qualification: 'RN-MW', 
     experience: 'Mid-level', 
     department: 'Emergency', 
@@ -233,7 +233,7 @@ export const initialNurses = [
   },
   { 
     id: 16, 
-    name: 'Daniel Kim', 
+    name: 'Daniel Akintayo', 
     qualification: 'RN', 
     experience: 'Senior', 
     department: 'Surgery', 
